@@ -34,7 +34,9 @@ correctness, and visual quality as separate requirements.
    **For any subject with volume (figure, animal, head, object, still life), read
    [form-and-light.md](references/form-and-light.md)** before blocking in: build
    from simple solids, wrap them with cross-contours, and fix one light direction
-   and its five values before colour or detail.
+   and its five values before colour or detail. For bent joints, hands, and faces
+   at any angle, also read [joints-and-faces.md](references/joints-and-faces.md):
+   landmarks per joint, Loomis head, and the implicit 3D-skeleton method.
    Read [effects.md](references/effects.md) before adding filters, textures,
    gradients, or theming, and [motion.md](references/motion.md) for logo or other
    SVG animation. **Before animating a character or an animal, read its
@@ -107,6 +109,7 @@ verified merely because XML parsing or an automated check passed.
 | Shadows, textures, grading, glass | Native filters from [effects.md](references/effects.md), clipped to the shape |
 | Fit to a raster reference | Complexity ladder + `compare_reference.mjs` overlay + `path_audit.py` |
 | Logo animation | CSS keyframes per [motion.md](references/motion.md); `capture_frames.mjs` for evidence |
+| Shaded figure, bent joints, a face at any angle | 3D skeleton + implicit anatomy (`scripts/lib/sdfkit.mjs`, `anatomy.mjs`) rendered to vector bands and lines per [joints-and-faces.md](references/joints-and-faces.md) |
 | Character animation | Joint groups, IK solved at sampled poses, the principles in [Character motion](references/motion.md#character-motion); review key frames with the user |
 | Preview | sharp/librsvg or resvg; use a browser for browser-specific behavior |
 | Delivery optimization | SVGO after visual approval |

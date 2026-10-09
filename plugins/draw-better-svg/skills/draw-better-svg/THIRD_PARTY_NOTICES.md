@@ -57,3 +57,18 @@ The construction reveal in `scripts/preview_html.mjs` was inspired by the idea o
 [shaom/svg-hand-drawn-skill](https://github.com/shaom/svg-hand-drawn-skill) (draw
 strokes, then reveal fills). That repository has no license file; none of its code
 or text is used.
+
+## Inigo Quilez: distance functions and rendering techniques
+
+`scripts/lib/sdfkit.mjs` reimplements in JavaScript several formulas published by
+Inigo Quilez at <https://iquilezles.org/articles/>: the round cone and rounded box
+distance functions and the ellipsoid approximation ("distance functions"), the
+quadratic smooth minimum ("smooth minimum"), ambient occlusion along the normal, and
+soft shadows ("soft shadows"). The articles' terms apply to that material.
+
+## Drawing method
+
+The joint landmarks, limb rhythm, and head construction in
+`references/joints-and-faces.md` describe common figure-drawing practice; the head
+follows the construction popularised by Andrew Loomis (*Drawing the Head and Hands*,
+1956). No text or images are reproduced.

@@ -65,6 +65,10 @@ dimensions N/A instead of forcing them into a misleading total score.
 | Pattern looks like a sticker | Flat `<pattern>` over folds | Bend and compress pattern pieces with the folds |
 | Pale stripes across a shaded limb | Shading polygon cut where the shadow changes sides; blur exposes the cuts | One continuous band per side ([form-and-light.md](form-and-light.md#shading-a-tube-from-the-light-vector)) |
 | Flat cap at a shoulder, ring at a wrist | Limb tube starts exactly at the joint | Start it inside the parent with a rounded start and no contour there |
+| Bent elbow or knee looks like a rubber hose | Width profile only; no bony landmarks | Olecranon, patella box, malleoli in the bone frame with a small blend radius ([joints-and-faces.md](joints-and-faces.md#joints-landmarks-that-must-survive-the-bend)) |
+| Both contours of a limb mirror each other | No straight-against-curve rhythm | Alternate: curved outer thigh against a straight inner, straight shin against a curved calf |
+| Face falls apart when the head turns | Features drawn flat on a 2D oval | Loomis ball in a rotated frame; features projected onto the surface and depth-tested |
+| Garment shows blotches over the bust and waist | Fabric follows every hollow of the body | Model the garment as an inflated, smoothly blended shell |
 | Kink at curve join | Misaligned handles | Align tangents; inspect curvature and handle lengths |
 | Wobbly contour | Excess anchors or noisy trace | Simplify with a controlled tolerance and compare silhouette |
 | Shapes almost touch | Accidental tangent | Add a deliberate gap or overlap |

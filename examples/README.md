@@ -10,6 +10,7 @@ files are not part of the installed skill.
 | --- | --- |
 | <img src="bicycle-boy/boy-bike.svg" width="320" alt="A boy riding a bicycle"> | **[A boy riding his bicycle](bicycle-boy/)** — an animated character: IK legs and arm, one 16 s clock, character-motion principles, and four review rounds with the user, each shown next to its fix |
 | <img src="contrapposto-figure/figure.svg" width="320" alt="A dancer in contrapposto: construction sheet and rendered figure"> | **[A dancer in contrapposto](contrapposto-figure/)** — a shaded human figure: head units, line of action, IK joints, and every shade solved from one 3D light; the construction sheet and the finished drawing come from the same joints |
+| <img src="implicit-figure/figure.svg" width="320" alt="The dancer rebuilt from a 3D skeleton: construction and rendered figure"> | **[An implicit figure](implicit-figure/)** — the same dancer from a 3D skeleton dressed in implicit anatomy: joints keep their landmarks when bent, the Loomis head works at any angle, and a joint-and-head study sheet shows both |
 | <img src="orbit-logo/logo-animated.svg" width="320" alt="The Orbit logo"> | **[Orbit](orbit-logo/)** — a logo reveal: draw-on without a start artifact, overshoot pop, wipe, pixel-exact end state, and a dark-background fix |
 
 ## Gallery

@@ -135,6 +135,7 @@ plugins/draw-better-svg/skills/draw-better-svg/
 │   ├── prompting-guide.md      briefs and revision prompts
 │   ├── review-and-repair.md    acceptance checks, reference fits, preview before delivery
 │   ├── form-and-light.md       construction solids, cross-contours, perspective, five values, materials
+│   ├── joints-and-faces.md     joint landmarks, limb rhythm, Loomis head, implicit 3D-skeleton figures
 │   ├── effects.md              tested filters, textures, grading, glass, theming, contrast
 │   ├── motion.md               logo animation: brief, patterns, measured rules, QA
 │   └── ecosystem.md            related skills, libraries, primary sources
