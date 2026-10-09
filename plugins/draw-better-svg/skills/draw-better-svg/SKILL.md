@@ -31,6 +31,10 @@ correctness, and visual quality as separate requirements.
    [prompting-guide.md](references/prompting-guide.md) for briefs and revision prompts,
    and [review-and-repair.md](references/review-and-repair.md) for acceptance checks
    and reference fits (tracing or reconstructing a raster source).
+   **For any subject with volume (figure, animal, head, object, still life), read
+   [form-and-light.md](references/form-and-light.md)** before blocking in: build
+   from simple solids, wrap them with cross-contours, and fix one light direction
+   and its five values before colour or detail.
    Read [effects.md](references/effects.md) before adding filters, textures,
    gradients, or theming, and [motion.md](references/motion.md) for logo or other
    SVG animation. **Before animating a character or an animal, read its
@@ -59,14 +63,20 @@ coordinates. Preserve the user's references and existing artwork constraints.
 1. **Composition:** allocate bounds, negative space, dominant silhouette, and
    layer order. For figures, place gesture and anatomical landmarks first. For
    diagrams, measure text and calculate node layout before routing connectors.
-2. **Structure:** draw the major masses in flat tones. Use local coordinates and
-   named groups. Render this pass when structure or subject recognition is uncertain.
+2. **Structure:** draw the major masses in flat tones, built from simple solids
+   (sphere, egg, cylinder, box) kept in a `construction` group. Use local
+   coordinates and named groups. Render this pass when structure or subject
+   recognition is uncertain.
 3. **Geometry:** refine a small set of purposeful Bézier segments, joins, cutouts,
    overlaps, and perspective. Prefer computed geometry to guessed path strings.
 4. **Style:** apply a limited palette, consistent line hierarchy, and a defined
-   light direction. Add texture only when it serves the requested style.
+   light direction. Shade in two tones first (lit plane, shadow shape), then add
+   the five values; warm light pairs with cool shadow, never black or grey. Make
+   gloss with sharp edges and local contrast, not with more detail. Add texture
+   only when it serves the requested style.
 5. **Review:** render at the intended display sizes; inspect the image. Run the
-   path audit on hand-built or traced contours. Fix the highest-impact visible
+   path audit on hand-built or traced contours. For shaded art, also inspect a
+   greyscale and a two-tone render ([value checks](references/form-and-light.md#value-and-shadow-shape-checks)). Fix the highest-impact visible
    defect in geometry or composition before adding detail.
 6. **Review with the user:** before handing over finished artwork, start
    `review_server.mjs` in the background, give the user its URL, and block on

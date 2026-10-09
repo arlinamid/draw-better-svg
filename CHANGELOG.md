@@ -6,6 +6,18 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
+### Added
+
+- **`references/form-and-light.md`**: construction drawing for SVG. Simple solids per subject (head,
+  eye, neck, torso, hand, foot, fruit, clouds, gems), figure gesture and head units, cross-contours
+  with a ring generator for foreshortened cylinders, perspective and lens choice, one light with five
+  values (an offset radial-gradient recipe and a cast/contact shadow), warm/cool palettes, materials
+  as contrast decisions (with a chrome recipe), line weight, and greyscale, two-tone, and thumbnail
+  checks. The recipes matched in Chromium, librsvg, and resvg within 0.01 % of pixels.
+- SKILL.md routes volumetric subjects to the new reference and names solids, two-tone shading, and
+  value checks in the drawing passes; the review rubric gains a Form dimension and seven shading
+  defects; the prompting guide gains "Make it look 3D" and "Make it shiny".
+
 ## [1.2.1] - 2026-09-27
 
 ### Added

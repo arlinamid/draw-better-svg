@@ -134,6 +134,7 @@ plugins/draw-better-svg/skills/draw-better-svg/
 │   ├── scripting-guide.md      library recipes (SVG.js, Paper.js, Rough.js, D3, ELK …)
 │   ├── prompting-guide.md      briefs and revision prompts
 │   ├── review-and-repair.md    acceptance checks, reference fits, preview before delivery
+│   ├── form-and-light.md       construction solids, cross-contours, perspective, five values, materials
 │   ├── effects.md              tested filters, textures, grading, glass, theming, contrast
 │   ├── motion.md               logo animation: brief, patterns, measured rules, QA
 │   └── ecosystem.md            related skills, libraries, primary sources

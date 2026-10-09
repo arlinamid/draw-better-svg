@@ -39,6 +39,7 @@ and attach at least one concrete observation to every score below 2.
 | Geometry | Do contours, joins, proportions, and perspective fit the intent? |
 | Separation | Are objects, limbs, arrow paths, and cutouts unambiguous? |
 | Style | Are stroke weights, corners, palette, and lighting coherent? |
+| Form | Do shaded objects read as solid: one light direction, distinct values, cast shadows, near forms larger and in front? |
 | Text/data | Are labels, glyphs, values, units, and relationships correct? |
 | Portability | Does the artifact behave in its required delivery context? |
 | Editability | Can named objects or parameters be changed without reconstructing the file? |
@@ -55,6 +56,13 @@ dimensions N/A instead of forcing them into a misleading total score.
 | A profile face reads as a ball with dots | Circle head; eye, mouth, ear placed on the circle | One contour with brow, nose, lips, chin, and jaw; eye just below the head's middle and set back from the profile; ear behind the jaw hinge; features never cross the cheek |
 | Head floats above the body | Neck stops short of the head, or starts at the chin | Run the neck from the collar into the nape, under the head, long enough for any head motion |
 | Feet look stuck on like blobs | The ankle was pinned to the contact point (pedal, floor, rung) | Pin the contact part (ball of the foot, palm) and solve the limb to the offset joint; let the foot pitch with the action; draw the shoe over the shin end |
+| Shaded sphere looks like a flat button | Radial gradient centred on the shape, so a dark ring circles it | Move the gradient centre and focus toward the light, r ≈ 75–80 % ([form-and-light.md](form-and-light.md#one-light-five-values)) |
+| Shaded objects look pasted together | Each object lit from a different direction | Choose one light; rederive every highlight, terminator, and cast shadow from it |
+| Object floats | No cast or contact shadow | Add a cast shadow away from the light, darkest at the contact |
+| Shadows look dirty | Shading with black or neutral grey | Use a deeper, cooler (or warmer) version of the local colour |
+| Gloss reads as plastic or satin | Soft blends only, highlight blurred | Hard-edged specular, darkest dark against brightest light, reflected horizon for chrome |
+| A limb toward the viewer looks short, not near | Outline only, no overlap or ellipses | Enlarge the near end, overlap the far forms, add cross-contour ellipses |
+| Pattern looks like a sticker | Flat `<pattern>` over folds | Bend and compress pattern pieces with the folds |
 | Kink at curve join | Misaligned handles | Align tangents; inspect curvature and handle lengths |
 | Wobbly contour | Excess anchors or noisy trace | Simplify with a controlled tolerance and compare silhouette |
 | Shapes almost touch | Accidental tangent | Add a deliberate gap or overlap |

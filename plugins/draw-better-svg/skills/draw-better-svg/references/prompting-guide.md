@@ -25,6 +25,8 @@ Use this sequence:
 | Make it detailed | Preserve these three identifying details; omit details that disappear at 32 px |
 | Make it hand-drawn | Use a clean underlying contour with restrained seeded stroke variation and sparse hatching |
 | Make it realistic | Fix pose, proportion, perspective, overlap, and one light direction before surface detail |
+| Make it look 3D | Build each object from a simple solid, wrap it with cross-contours, shade light, halftone, core shadow, reflected light, and a cast shadow from one light |
+| Make it shiny | Put the darkest dark against the brightest highlight with hard edges; keep matte parts soft |
 | Optimize it | Preserve appearance and required editing/animation hooks; report the actual size change |
 | Match the reference | Preserve these landmarks and proportions; state which features cannot be recovered from the reference |
 
