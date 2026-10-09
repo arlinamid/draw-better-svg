@@ -6,6 +6,8 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
+## [1.3.0] - 2026-10-09
+
 ### Added
 
 - **`references/form-and-light.md`**: construction drawing for SVG. Simple solids per subject (head,
@@ -147,7 +149,8 @@ First packaged release.
 - The skill moved from the repository root into the plugin layout; its content is unchanged
   apart from a note to run the audit with `python` where `python3` is missing.
 
-[Unreleased]: https://github.com/arlinamid/draw-better-svg/compare/v1.2.1...HEAD
+[Unreleased]: https://github.com/arlinamid/draw-better-svg/compare/v1.3.0...HEAD
+[1.3.0]: https://github.com/arlinamid/draw-better-svg/compare/v1.2.1...v1.3.0
 [1.2.1]: https://github.com/arlinamid/draw-better-svg/compare/v1.2.0...v1.2.1
 [1.2.0]: https://github.com/arlinamid/draw-better-svg/compare/v1.1.0...v1.2.0
 [1.1.0]: https://github.com/arlinamid/draw-better-svg/compare/v1.0.0...v1.1.0
