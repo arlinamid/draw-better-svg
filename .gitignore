@@ -5,3 +5,4 @@ __pycache__/
 review/
 *.tgz
 .svg-review/
+.kilo/

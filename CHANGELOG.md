@@ -14,9 +14,6 @@ All notable changes to this project are documented here. The format follows
   values (an offset radial-gradient recipe and a cast/contact shadow), warm/cool palettes, materials
   as contrast decisions (with a chrome recipe), line weight, and greyscale, two-tone, and thumbnail
   checks. The recipes matched in Chromium, librsvg, and resvg within 0.01 % of pixels.
-- **`examples/contrapposto-figure/`**: a dancer in contrapposto, construction sheet and rendered
-  figure from one generator; every tube is shaded from one 3D light. Its defects became reference
-  sections (shading a tube from the light vector, joins, clothing, draw order) and two review rows.
 - **`references/joints-and-faces.md`**: landmarks for shoulder, elbow, wrist and hand, hip, knee,
   ankle and foot; straight-against-curve limb rhythm and male/female differences; the Loomis head
   with surface-projected features; and the implicit method: a 3D skeleton with IK, primitives in
@@ -25,8 +22,6 @@ All notable changes to this project are documented here. The format follows
 - **`scripts/lib/sdfkit.mjs`** and **`scripts/lib/anatomy.mjs`**: the engine (round cone, ellipsoid,
   rounded box, sphere, plane, smooth min/max, 3D IK, render, bands, lines, seams, feature curves)
   and the arm, hand, leg, and head builders. No dependencies.
-- **`examples/implicit-figure/`**: the dancer rebuilt with the engine, plus an elbow, knee, and head
-  study; both sheets pass `path_audit.py --strict`.
 - SKILL.md routes volumetric subjects to the new reference and names solids, two-tone shading, and
   value checks in the drawing passes; the review rubric gains a Form dimension and seven shading
   defects; the prompting guide gains "Make it look 3D" and "Make it shiny".

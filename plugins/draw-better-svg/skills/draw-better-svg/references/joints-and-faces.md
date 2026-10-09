@@ -14,9 +14,8 @@
 
 Read [form-and-light.md](form-and-light.md) first for solids, cross-contours, and light.
 This file covers the two places where 2D tubes fail: the bend of a joint and the face
-seen at any angle. The worked example is
-[the implicit figure](https://github.com/arlinamid/draw-better-svg/tree/main/examples/implicit-figure);
-its engine is `scripts/lib/sdfkit.mjs` and its anatomy builders `scripts/lib/anatomy.mjs`.
+seen at any angle. The engine is `scripts/lib/sdfkit.mjs` and its anatomy builders
+`scripts/lib/anatomy.mjs`.
 
 ## When to read this
 

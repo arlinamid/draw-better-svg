@@ -202,10 +202,8 @@ segments, and some of them are visible in the outline.
   and cheekbone on the shadow side, light eye-socket shading, a small shadow under
   the lower lip, and the cast shadow of the jaw on the neck.
 
-Worked example: [a dancer in contrapposto](https://github.com/arlinamid/draw-better-svg/tree/main/examples/contrapposto-figure),
-construction sheet and rendered figure from one generator. Tubes stop working at bent
-joints and turned heads; for those, build the figure in 3D as in
-[joints-and-faces.md](joints-and-faces.md).
+Tubes stop working at bent joints and turned heads; for those, build the figure in 3D
+as in [joints-and-faces.md](joints-and-faces.md).
 
 Light placement changes mood without changing structure: side light splits a face,
 top light darkens the eye sockets, light from below throws shadows upward, rim
