@@ -63,6 +63,8 @@ dimensions N/A instead of forcing them into a misleading total score.
 | Gloss reads as plastic or satin | Soft blends only, highlight blurred | Hard-edged specular, darkest dark against brightest light, reflected horizon for chrome |
 | A limb toward the viewer looks short, not near | Outline only, no overlap or ellipses | Enlarge the near end, overlap the far forms, add cross-contour ellipses |
 | Pattern looks like a sticker | Flat `<pattern>` over folds | Bend and compress pattern pieces with the folds |
+| Pale stripes across a shaded limb | Shading polygon cut where the shadow changes sides; blur exposes the cuts | One continuous band per side ([form-and-light.md](form-and-light.md#shading-a-tube-from-the-light-vector)) |
+| Flat cap at a shoulder, ring at a wrist | Limb tube starts exactly at the joint | Start it inside the parent with a rounded start and no contour there |
 | Kink at curve join | Misaligned handles | Align tangents; inspect curvature and handle lengths |
 | Wobbly contour | Excess anchors or noisy trace | Simplify with a controlled tolerance and compare silhouette |
 | Shapes almost touch | Accidental tangent | Add a deliberate gap or overlap |

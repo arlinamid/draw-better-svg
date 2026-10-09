@@ -8,6 +8,8 @@
 - Cross-contours and foreshortening
 - Perspective and depth
 - One light, five values
+- Shading a tube from the light vector
+- Joins, clothing, and draw order
 - Colour temperature and palette
 - Materials are contrast decisions
 - Line weight
@@ -145,6 +147,64 @@ touches the ground.
 For a cylinder, use the same five stops in a `linearGradient` across its width.
 Ground every object and figure with a cast shadow that is darkest at the contact.
 
+## Shading a tube from the light vector
+
+Limbs, necks, torsos, fingers, and fruit are tubes: two edge polylines sampled at the
+same count. Shade them from a 3D light instead of choosing a shadow side per part.
+
+For a cross-section with in-plane normal `n` (pointing to edge A) and the light
+`L = (Lx, Ly, Lz)`, with `z` toward the viewer, the surface angle `α` runs from −90°
+(edge B) to +90° (edge A) and its brightness is `(n·L) sin α + Lz cos α`:
+
+- brightest at `α₀ = atan2(n·L, Lz)`;
+- terminator at `α₀ − 90°` (shadow on edge B) when `α₀ ≥ 0`, else at `α₀ + 90°`
+  (shadow on edge A);
+- the point at angle `α` lies at `centre + sin α · halfWidth` toward that edge.
+
+Draw five bands between those angles, each blurred and clipped to the tube outline:
+light (`α₀ ± 55°`), the saturated transition (22° on the lit side of the terminator),
+the shadow shape (terminator to the shadow edge), the core (4–34° past the
+terminator; the edge keeps the lighter reflected value), and an optional specular
+(`α₀ ± 9°`). The shadow width follows from the geometry: a limb that runs along the
+light's direction gets a thin shadow, one across it a wide one.
+
+**Build one continuous band per side.** Where `n·L` changes sign the shadow moves
+to the other edge. Cutting the band into runs there leaves cut ends, and the blur
+turns every cut into a pale stripe across the limb. Instead, give each side its own
+polygon that collapses onto its edge wherever the shadow is on the other side.
+
+**Line weight from the same frame.** A thin band from 80° to 90° on the shadow side
+is a contour that tapers by itself; add a hairline outline for the lit side.
+
+Keep the sample count low (a limb needs about 20 cross-sections), drop points closer
+than a few pixels before smoothing, write Bézier controls at 0.01 precision, cap
+Catmull-Rom handles at about 0.4 of the chord, and make a clean corner where a band
+doubles back. Otherwise `path_audit.py` reports hundreds of near-kinks and tiny
+segments, and some of them are visible in the outline.
+
+## Joins, clothing, and draw order
+
+- **Bury joins.** Start an arm inside the torso and a hand inside the forearm with a
+  rounded start (width 0 rising to full over a few percent of the length) and draw
+  no contour along the buried part. A tube that starts at the joint shows a flat cap
+  at the shoulder and a ring at the wrist.
+- **One tube for neck and torso.** A separate neck under the torso's top edge leaves
+  a line across the neck.
+- **Clothing is a clip, not a second drawing.** Shade the body once in skin and once
+  in the garment palette, then clip the garment copy to a region whose neckline and
+  hem are cross-contours (below eye level they bow downward). Leggings end in a
+  curved clip at the ankle, not at the tube's flat end.
+- **Depth decides draw order.** A knee bent toward the viewer is in front; draw that
+  leg after the standing one. Its bones are foreshortened in the picture plane, so
+  solve its IK with shorter 2D lengths; full lengths swing the knee sideways across
+  the other leg.
+- **The head needs planes, not only a gradient.** Add the side plane past the temple
+  and cheekbone on the shadow side, light eye-socket shading, a small shadow under
+  the lower lip, and the cast shadow of the jaw on the neck.
+
+Worked example: [a dancer in contrapposto](https://github.com/arlinamid/draw-better-svg/tree/main/examples/contrapposto-figure),
+construction sheet and rendered figure from one generator.
+
 Light placement changes mood without changing structure: side light splits a face,
 top light darkens the eye sockets, light from below throws shadows upward, rim
 light from both sides leaves a bright central band, and flat frontal light leaves
@@ -228,7 +288,7 @@ await sharp('review/drawing-256.png').resize(64).toFile('review/thumb.png');
 | Check | Pass when |
 | --- | --- |
 | Value (greyscale) | Light, halftone, core shadow, and cast shadow are distinct; colour was not doing the work of value |
-| Two-tone shadow shapes | The black shapes alone describe the forms and agree with one light direction. Dark materials (chrome, black fabric) go mostly black; judge them on the highlights instead |
+| Two-tone shadow shapes | The black shapes alone describe the forms and agree with one light direction. One global threshold turns dark materials (chrome, dark leggings) mostly black and light skin mostly white; threshold each material at its own halftone value instead |
 | Thumbnail | The silhouette and pose read at 64 px |
 | Light consistency | Every highlight, terminator, and cast shadow agrees with the chosen light |
 | Construction overlay | With the construction group shown, landmarks sit on head-unit lines and on the line of action |

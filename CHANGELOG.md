@@ -14,6 +14,9 @@ All notable changes to this project are documented here. The format follows
   values (an offset radial-gradient recipe and a cast/contact shadow), warm/cool palettes, materials
   as contrast decisions (with a chrome recipe), line weight, and greyscale, two-tone, and thumbnail
   checks. The recipes matched in Chromium, librsvg, and resvg within 0.01 % of pixels.
+- **`examples/contrapposto-figure/`**: a dancer in contrapposto, construction sheet and rendered
+  figure from one generator; every tube is shaded from one 3D light. Its defects became reference
+  sections (shading a tube from the light vector, joins, clothing, draw order) and two review rows.
 - SKILL.md routes volumetric subjects to the new reference and names solids, two-tone shading, and
   value checks in the drawing passes; the review rubric gains a Form dimension and seven shading
   defects; the prompting guide gains "Make it look 3D" and "Make it shiny".
